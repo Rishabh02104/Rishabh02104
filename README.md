@@ -11,7 +11,7 @@ I build tools for job seekers and work with aerial imagery. Across both, I care 
 | Project | Engineering decision | Tools |
 | --- | --- | --- |
 | [CareerForge.AI](https://github.com/Rishabh02104/Careerforge-ai) · [App](https://careerforge-ai-red.vercel.app/) | Separated the four-part resume score from generated advice so candidates can check the arithmetic. | Next.js, TypeScript, Groq |
-| [Drone road detection and measurement](https://github.com/Rishabh02104/drone-binary-terrain-mapping) | Narrowed the scope from terrain reconstruction to road masks and calibrated estimates of length, width and area. | Python, PyTorch, OpenCV, Streamlit |
+| [Drone road detection and measurement](https://github.com/Rishabh02104/drone-binary-terrain-mapping) · [Demo](https://roadmap-road-measurement.vercel.app/) | Narrowed the scope from terrain reconstruction to road masks and calibrated estimates of length, width and area. | Python, PyTorch, OpenCV, Streamlit |
 | [AI Job Agent](https://github.com/Rishabh02104/AI_Job_Agent) | Ranked jobs by semantic similarity and investigated how to distinguish a browser attempt from an employer confirmation. Automated submission remains experimental. | FastAPI, MiniLM, pgvector, Playwright |
 | [RishavendraOS](https://github.com/Rishabh02104/RishavendraOS) | Connected a particle brain to five project studies, with a separate recruiter view for quick access. | Three.js, GLSL, React |
 
